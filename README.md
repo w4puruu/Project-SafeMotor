@@ -53,7 +53,8 @@
 
 ## 6. 결과
 
-https://www.youtube.com/watch?v=AbPUcZHwljQ
+시연 영상 https://youtu.be/n_iTRuN7IAU
+설명 포함 https://www.youtube.com/watch?v=AbPUcZHwljQ
 
 ## 7. 시행착오와 해결
 
